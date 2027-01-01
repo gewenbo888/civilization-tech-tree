@@ -68,7 +68,7 @@ export default function PlatformPage() {
             {lang === "zh" ? '别再让 12% 平台抽成吞噬你的现金流' : 'Stop Losing $400+/mo on 12% Platform Fees'}
           </h2>
           <p className="text-sm opacity-80 leading-relaxed mb-5">
-            {lang === "zh" ? '经过 29 天 180 轮实测 83 款在线工具，所以我们将 83 个 MCP/x402 接口、81 套自托管源码包（$59 立省 $1,680，单买 $1,739）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。' : 'After 29 days testing 83 live tools across 180 runs, we open-sourced all 83 MCP/x402 APIs and bundled 81 self-hosted kits ($59 vs $1,739 — save $1,680) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.'}
+            {lang === "zh" ? '经过 29 天 180 轮实测 130 款在线工具，所以我们将 130 个 MCP/x402 接口、128 套自托管源码包（$59 立省 $2,573，单买 $2,632）与 18 万字《现实主权》数字版（¥99 / $29）直接打包交付，利润 100% 归你。' : 'After 29 days testing 130 live tools across 180 runs, we open-sourced all 130 MCP/x402 APIs and bundled 128 self-hosted kits ($59 vs $2,632 — save $2,573) plus the 180k-word Reality Sovereignty Digital OS ($29), so 100% margin stays yours.'}
           </p>
           <div className="grid sm:grid-cols-2 gap-3 mb-4">
             <a href="https://psyverse.fun/pay?src=civilization-tech-tree&sku=master" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
@@ -76,12 +76,13 @@ export default function PlatformPage() {
               <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? '《现实主权》五卷本数字自贩机 →' : 'Reality Sovereignty Digital Edition →'}</div>
             </a>
             <a href="https://sovereign-ai.psyverse.fun/?src=civilization-tech-tree" target="_blank" rel="noopener noreferrer" className="block rounded-xl border border-current/20 p-4 hover:border-current/50 transition-colors">
-              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">{lang === "zh" ? '生产源码合辑 · $59 对比 $1,739' : 'PRODUCTION BUNDLE · $59 VS $1,739'}</div>
-              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? 'Sovereign AI Hub（83 工具 · 81 源码包）→' : 'Sovereign AI Hub (83 Tools · 81 Kits) →'}</div>
+              <div className="font-mono text-[10px] uppercase tracking-wider opacity-70">{lang === "zh" ? '生产源码合辑 · $59 对比 $2,632' : 'PRODUCTION BUNDLE · $59 VS $2,632'}</div>
+              <div className="text-sm md:text-base font-semibold mt-1">{lang === "zh" ? 'Sovereign AI Hub（130 工具 · 128 源码包）→' : 'Sovereign AI Hub (130 Tools · 128 Kits) →'}</div>
             </a>
           </div>
           <div className="flex flex-wrap gap-5 font-mono text-xs opacity-75">
-            <a href="https://psyverse.fun/pay?src=civilization-tech-tree&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === "zh" ? '自贩机 81 件套 ($59) →' : 'Unlock 81-Kit ($59) →'}</a>
+            <a href="https://psyverse.fun/pay?src=civilization-tech-tree&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === "zh" ? '自贩机 128 件套 ($59) →' : 'Unlock 128-Kit ($59) →'}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=civilization-tech-tree&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === 'zh' ? '$9 核心 5 件套体验包 ↗' : '$9 Top-5 Starter Pack ↗'}</a>
             <a href="https://ai-for-money.psyverse.fun/?src=civilization-tech-tree" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === "zh" ? 'AI 搞钱实战配方库 ↗' : 'AI for Money Playbooks ↗'}</a>
             <a href="https://psyverse.fun/payment?src=civilization-tech-tree" target="_blank" rel="noopener noreferrer" className="hover:opacity-100 underline underline-offset-4">{lang === "zh" ? '官方收款通道（微信 · 支付宝 · USDC · PayPal）↗' : 'Official Settlement (WeChat · Alipay · USDC · PayPal) ↗'}</a>
           </div>
